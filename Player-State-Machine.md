@@ -1,14 +1,14 @@
 # State Descriptions
 ## Idle
 Idle state. No keys pressed.  
-idle animation played on loop
+idle animation played on loop  
 **Get here from** _Walking_, _Falling_ (Jumping?)  
 **Leave here to** _Walking_ **by** left/right pushed  
 **Leave here to** _Windup_ **by** jump pushed  
 
 ## Walking
 moving left/right. velocity increased to max point while keys are pushed  
-walking animation on loop; flipped horizontally for left or right
+walking animation on loop; flipped horizontally for left or right  
 **Get here from** _Idle_, _Falling_  
 **Leave here to** _Idle_ **by** velocity.x == 0 __or__ left/right !pushed (choose)  
 **Leave here to** _Windup_ **by** jump pushed  
