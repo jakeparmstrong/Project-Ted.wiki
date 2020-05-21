@@ -32,6 +32,7 @@ Falling animation. left/right should direct velocity.x and animation flip still
 
 # State-change events
 
+- state == walking && no key push -> state = idle
 - state == idle && player_left.pushed || player_right.pushed  -> state = walking   
 - state == idle || state == walking && player_jump.pushed -> state = windup   
 - state == windup && animation_finished -> state = jumping
