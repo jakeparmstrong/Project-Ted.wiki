@@ -1,0 +1,30 @@
+## Idle
+Idle state. No keys pressed.  
+idle animation played on loop
+**Get here from** _Walking_, _Falling_ (Jumping?)  
+**Leave here to** _Walking_ **by** left/right pushed  
+**Leave here to** _Windup_ **by** jump pushed  
+
+## Walking
+moving left/right. velocity increased to max point while keys are pushed  
+walking animation on loop; flipped horizontally for left or right
+**Get here from** _Idle_, _Falling_  
+**Leave here to** _Idle_ **by** velocity.x == 0 __or__ left/right !pushed (choose)  
+**Leave here to** _Windup_ **by** jump pushed  
+
+## Windup
+State to play windup frames of jump animation (Ted prepares to jump but doesn't take off). left/right should direct velocity.x and animation flip still  
+**Get here from** _Walking_, _Idle_  
+**Leave here to** _Jumping_ **by** signal animation_finished  
+
+## Jumping
+State where Ted is in rising portion of jump. Maybe allow hold for higher jump in this state. left/right should direct velocity.x and animation flip still  
+**Get here from** _Windup_  
+**Leave here to** _Falling_ **by** velocity.y = 0 and !is_on_floor
+
+## Falling
+Falling animation. left/right should direct velocity.x and animation flip still  
+**Get here from** _Walking_, _Jumping_; Initialization  
+**Leave here to** _Walking_ **by** is_on_floor and left/right pressed
+**Leave here to** _Jumping_ **by** is_on_floor and jump pressed
+**Leave here to** _Idle_ **by** is_on_floor
