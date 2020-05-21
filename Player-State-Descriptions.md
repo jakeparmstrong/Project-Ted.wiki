@@ -25,6 +25,6 @@ State where Ted is in rising portion of jump. Maybe allow hold for higher jump i
 ## Falling
 Falling animation. left/right should direct velocity.x and animation flip still  
 **Get here from** _Walking_, _Jumping_; Initialization  
-**Leave here to** _Walking_ **by** is_on_floor and left/right pressed
-**Leave here to** _Jumping_ **by** is_on_floor and jump pressed
+**Leave here to** _Walking_ **by** is_on_floor and left/right pressed  
+**Leave here to** _Jumping_ **by** is_on_floor and jump pressed  
 **Leave here to** _Idle_ **by** is_on_floor
