@@ -10,7 +10,7 @@ idle animation played on loop
 moving left/right. velocity increased to max point while keys are pushed  
 walking animation on loop; flipped horizontally for left or right  
 **Get here from** _Idle_, _Falling_  
-**Leave here to** _Idle_ **by** velocity.x == 0 __or__ left/right !pushed (choose)  
+**Leave here to** _Idle_ **by** left/right !pushed   
 **Leave here to** _Windup_ **by** jump pushed  
 
 ## Windup
