@@ -1,3 +1,4 @@
+# State Descriptions
 ## Idle
 Idle state. No keys pressed.  
 idle animation played on loop
@@ -28,3 +29,11 @@ Falling animation. left/right should direct velocity.x and animation flip still
 **Leave here to** _Walking_ **by** is_on_floor and left/right pressed  
 **Leave here to** _Jumping_ **by** is_on_floor and jump pressed  
 **Leave here to** _Idle_ **by** is_on_floor
+
+# State-change events
+
+- state == idle && player_left.pushed || player_right.pushed  -> state = walking   
+- state == idle || state == walking && player_jump.pushed -> state = windup   
+- state == windup && animation_finished -> state = jumping
+- !is_on_floor && velocity.y == 0 -> state = falling [is this ok?]
+- state == falling && is_on_floor -> state = idle
