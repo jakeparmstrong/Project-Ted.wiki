@@ -36,5 +36,5 @@ Falling animation. left/right should direct velocity.x and animation flip still
 - state == idle && player_left.pushed || player_right.pushed  -> state = walking   
 - state == idle || state == walking && player_jump.pushed -> state = windup   
 - state == windup && animation_finished -> state = jumping
-- !is_on_floor && velocity.y == 0 -> state = falling [is this ok?]
+- !is_on_floor && velocity.y == 0 -> state = falling
 - state == falling && is_on_floor -> state = idle
