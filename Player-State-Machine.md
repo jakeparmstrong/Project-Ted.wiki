@@ -26,11 +26,16 @@ State where Ted is in rising portion of jump. Maybe allow hold for higher jump i
 ## Falling
 Falling animation. left/right should direct velocity.x and animation flip still  
 **Get here from** _Walking_, _Jumping_; Initialization  
-**Leave here to** _Walking_ **by** is_on_floor and left/right pressed  
-**Leave here to** _Jumping_ **by** is_on_floor and jump pressed  
-**Leave here to** _Idle_ **by** is_on_floor
+**Leave here to** _Landing_ **by** is_on_floor
 
-# State-change events
+## Landing
+Landing Animation. Basically operates as walking (left/right directs velocity.x and animation flip)
+**Get here from** _Falling_
+**Leave here to** _Walking_ **by** left/right pressed and signal animation_finished  
+**Leave here to** _Jumping_ **by** jump pressed and signal animation_finished  
+**Leave here to** _Idle_ **by** signal animation_finished  
+
+# Change: State-change events
 
 - state == walking && no key push -> state = idle
 - state == idle && player_left.pushed || player_right.pushed  -> state = walking   
