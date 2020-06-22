@@ -31,15 +31,14 @@ Falling animation. left/right should direct velocity.x and animation flip still
 ## Landing
 Landing Animation. Basically operates as walking (left/right directs velocity.x and animation flip)  
 **Get here from** _Falling_  
-**Leave here to** _Walking_ **by** left/right pressed and signal animation_finished  
-**Leave here to** _Jumping_ **by** jump pressed and signal animation_finished  
 **Leave here to** _Idle_ **by** signal animation_finished  
 
-# Change: State-change events
+# State-change events
 
 - state == walking && no key push -> state = idle
 - state == idle && player_left.pushed || player_right.pushed  -> state = walking   
 - state == idle || state == walking && player_jump.pushed -> state = windup   
 - state == windup && animation_finished -> state = jumping
 - !is_on_floor && velocity.y == 0 -> state = falling
-- state == falling && is_on_floor -> state = idle
+- state == falling && is_on_floor -> state = landing
+- state == falling && animation_finished -> state = landing
