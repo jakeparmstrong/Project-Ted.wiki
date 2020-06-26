@@ -17,6 +17,8 @@ walking animation on loop; flipped horizontally for left or right
 State to play windup frames of jump animation (Ted prepares to jump but doesn't take off). left/right should direct velocity.x and animation flip still  
 **Get here from** _Walking_, _Idle_  
 **Leave here to** _Jumping_ **by** signal animation_finished  
+**Leave here to** _Idle_ **by** signal animation_finished && !(jump pushed)
+
 
 ## Jumping
 State where Ted is in rising portion of jump. Maybe allow hold for higher jump in this state. left/right should direct velocity.x and animation flip still  
