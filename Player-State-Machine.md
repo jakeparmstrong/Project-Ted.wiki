@@ -1,3 +1,9 @@
+The most up-to-date FSM for ted is [found here](https://github.com/jakeparmstrong/Project-Ted/blob/master/meta/Ted_State_Machine.png); it is basically accurate except for the fact that "falling" can be arrived at by any state (just too messy already to add that)
+
+Below is out-of-date, but I don't want to delete it just yet. Consider it archival material...
+
+
+
 # State Descriptions
 ## Idle
 Idle state. No keys pressed.  
